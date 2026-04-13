@@ -1,0 +1,12 @@
+{
+  "topic": "demo-messages",
+  "partition": 0,
+  "offset": 128,
+  "key": "06482f10-8ea1-4827-bdc7-36fcf410a41c",
+  "value": {
+    "id": "06482f10-8ea1-4827-bdc7-36fcf410a41c",
+    "sequence": 1,
+    "sent_at": "2026-04-10T04:19:59.192585+00:00",
+    "body": "Hello from producer (message #1)"
+  }
+}
